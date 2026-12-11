@@ -1,0 +1,4 @@
+# local harness artifacts (never published from this fork)
+openspec/
+.hermes/
+.tbin/
